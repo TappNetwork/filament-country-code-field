@@ -6,6 +6,6 @@
       "build:styles": "npx @tailwindcss/cli -i ./resources/css/countrycode.css -o ./dist/countrycode.css --minify"
     },
     "dependencies": {
-      "@tailwindcss/cli": "^4.0.6"
+      "@tailwindcss/cli": "^4.3.5"
     }
 }
